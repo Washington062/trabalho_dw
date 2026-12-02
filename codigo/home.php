@@ -7,14 +7,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
-    <link rel="stylesheet" href="estetica.css">
 </head>
 <body>
-    <form action="salvar_postagem.php">
-        Texto: <br>
-        <input type="text" name="texto"> <br><br>
-
-        <input type="submit" value="Publicar">
-    </form>
+    <a href="form_postagem.php">Nova postagem</a> <br>
+    <a href="listar_postagem.php">Ver postagens</a> <br>
+    <a href="pesquisar_usuario.php">Pesquisar usuários</a> <br>
+    <a href="deslogar.php">Sair...</a>
 </body>
 </html>

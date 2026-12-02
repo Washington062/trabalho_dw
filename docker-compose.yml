@@ -14,7 +14,7 @@ services:
     container_name: "mariadb-dw"
     restart: always
     volumes:
-      - ./banco.sql:/docker-entrypoint-initdb.d/banco.sql
+      - ./db_dw.sql:/docker-entrypoint-initdb.d/db_dw.sql
     environment:
       - MARIADB_USER=root
       - MARIADB_ROOT_PASSWORD=123

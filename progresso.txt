@@ -1,0 +1,6 @@
+requisito 1 ok
+
+requisito 2 ok
+
+requisito 12 ok
+

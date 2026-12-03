@@ -1,0 +1,9 @@
+requisito 12 ok - o repositório tem o SQL que cria o banco
+
+requisito 1 ok - o banco está criado
+
+requisito 13 ok - o repositório tem o SQL que insere registros
+
+requisito 2 ok - tem relacionamentos
+
+requisito 6 PENDENTE - página para listar registros

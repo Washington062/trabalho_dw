@@ -6,4 +6,8 @@ requisito 13 ok - o repositório tem o SQL que insere registros
 
 requisito 2 ok - tem relacionamentos
 
-requisito 6 PENDENTE - página para listar registros
+requisito 6 ok - página para listar registros
+
+requisito 3 ok - formullários para registros
+
+requisito 

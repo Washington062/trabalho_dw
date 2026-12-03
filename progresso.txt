@@ -15,3 +15,6 @@ requisito 5 ok - checkbox em um dos cadastros
 requisito 10 ok - CSS e Bootstrap
 
 requisito 8 PENDENTE - session
+
+requisito 11 ok - usar docker
+

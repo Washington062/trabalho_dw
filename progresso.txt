@@ -10,4 +10,8 @@ requisito 6 ok - página para listar registros
 
 requisito 3 ok - formullários para registros
 
-requisito 5 PENDENTE - checkbox em um dos cadastros
+requisito 5 ok - checkbox em um dos cadastros
+
+requisito 10 ok - CSS e Bootstrap
+
+requisito 8 PENDENTE - session

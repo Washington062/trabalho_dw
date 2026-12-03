@@ -10,4 +10,4 @@ requisito 6 ok - página para listar registros
 
 requisito 3 ok - formullários para registros
 
-requisito 
+requisito 5 PENDENTE - checkbox em um dos cadastros

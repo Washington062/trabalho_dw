@@ -1,22 +1,20 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-br">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Login</title>
     <link rel="stylesheet" href="estetica.css">
-
 </head>
-<body>
+<body class="container mt-5">
+    <h2>Login</h2>
     <form action="verificar_login.php" method="post">
         E-mail: <br>
-        <input type="text" name="email"> <br><br>
+        <input type="text" name="email" class="form-control" required> <br>
         Senha: <br>
-        <input type="text" name="senha"> <br><br>
+        <input type="password" name="senha" class="form-control" required> <br>
 
-        <input type="submit" value="Logar">
-
-        <a href="form_usuario.php">Não tem conta? Crie agora!</a>
+        <input type="submit" value="Logar" class="btn btn-primary">
+        <a href="form_usuario.php" class="btn btn-link">Não tem conta? Crie agora!</a>
     </form>
 </body>
 </html>

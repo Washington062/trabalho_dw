@@ -1,25 +1,25 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-br">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Cadastro de Usuário</title>
     <link rel="stylesheet" href="estetica.css">
 </head>
-<body>
+<body class="container mt-5">
+    <h2>Cadastrar Usuário</h2>
     <form action="salvar_usuario.php" method="post" enctype="multipart/form-data">
         Nome: <br>
-        <input type="text" name="nome"> <br><br>
+        <input type="text" name="nome" class="form-control" required> <br>
         Apelido: <br>
-        <input type="text" name="apelido"> <br><br>
+        <input type="text" name="apelido" class="form-control" required> <br>
         E-mail: <br>
-        <input type="text" name="email"> <br><br>
+        <input type="text" name="email" class="form-control" required> <br>
         Senha: <br>
-        <input type="text" name="senha"> <br><br>
+        <input type="password" name="senha" class="form-control" required> <br>
         Foto: <br>
-        <input type="file" name="foto"> <br><br>
+        <input type="file" name="foto" class="form-control" required> <br>
 
-        <input type="submit" value="Cadastrar">
+        <input type="submit" value="Cadastrar" class="btn btn-success">
     </form>
 </body>
 </html>
